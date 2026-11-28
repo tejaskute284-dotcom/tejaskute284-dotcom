@@ -20,7 +20,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
 
 <div align="center">
   <a href="https://tejaskute.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Portfolio-portfolio--beryl--phi--51.vercel.app-202124?style=for-the-badge&logo=googlechrome&logoColor=D6B878&labelColor=17191D" alt="Live Portfolio Website" />
+    <img src="https://img.shields.io/badge/Live_https://tejaskute.vercel.app/-202124?style=for-the-badge&logo=googlechrome&logoColor=D6B878&labelColor=17191D" alt="Live Portfolio Website" />
   </a>
 </div>
 
