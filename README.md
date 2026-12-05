@@ -177,7 +177,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
   </a>
   &nbsp;
   <a href="https://github.com/Tejaskute24">
-    <img src="https://img.shields.io/badge/GitHub-tejaskute284--dotcom-202124?style=for-the-badge&logo=github&logoColor=D6B878&labelColor=17191D" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-Tejaskute24-202124?style=for-the-badge&logo=github&logoColor=D6B878&labelColor=17191D" alt="GitHub Profile" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/tejas-kute-512aa2363">
