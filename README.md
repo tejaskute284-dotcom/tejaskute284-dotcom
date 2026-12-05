@@ -62,7 +62,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
 * **Key Contributors**: **Tejas Kute** &bull; **Shreya Desai** &bull; **Aaryan Raorane**
 * **Contribution**: Engineered interactive frontend views, designed clean reusable UI components, and collaborated on end-to-end API integration and client-side validation logic.
 * **Tech Stack**: JavaScript (ES6+), React.js, HTML5, CSS3, RESTful APIs, Git.
-* **Repository**: [Aerus Infotech Internship Workspace](https://github.com/tejaskute284-dotcom)
+* **Repository**: [Aerus Infotech Internship Workspace](https://github.com/Tejaskute24)
 
 ---
 
@@ -72,7 +72,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
 * **Key Contributors**: **Tejas Kute** &bull; **Shreya Desai** &bull; **Aaryan Raorane**
 * **Contribution**: Developed the forensic document ingestion architecture, integrated cryptographic validation mechanisms, and structured the verification REST endpoints.
 * **Tech Stack**: Python, Computer Vision, FastAPI/Flask, Cryptography, RESTful APIs.
-* **Repository**: [SatyaSetu Project Repository](https://github.com/tejaskute284-dotcom/SatyaSetu)
+* **Repository**: [SatyaSetu Project Repository](https://github.com/Tejaskute24/SatyaSetu)
 
 ---
 
@@ -82,7 +82,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
 * **Key Contributors**: **Tejas Kute** &bull; **Shreya Desai** &bull; **Aaryan Raorane**
 * **Contribution**: Implemented interactive telemetry views, automated wizard dispatch workflows, multi-role security guards, and animated data monitoring visualizations.
 * **Tech Stack**: JavaScript (ES6+), Chart.js, HTML5, CSS3 / Tailwind, Map Engine, Anime.js.
-* **Repository**: [CryoNex Project Repository](https://github.com/tejaskute284-dotcom)
+* **Repository**: [CryoNex Project Repository](https://github.com/Tejaskute24)
 
 ---
 
@@ -92,7 +92,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
 * **Key Contributors**: **Tejas Kute** &bull; **Shreya Desai** &bull; **Aaryan Raorane**
 * **Contribution**: Designed the state synchronization engine, modular task decomposition system, and minimal distraction-free developer interface.
 * **Tech Stack**: TypeScript, React / Next.js, Node.js, Tailwind CSS, Local Persistence.
-* **Repository**: [FlowState Project Repository](https://github.com/tejaskute284-dotcom/flowstate)
+* **Repository**: [FlowState Project Repository](https://github.com/Tejaskute24/flowstate)
 
 ---
 
@@ -176,7 +176,7 @@ I am actively seeking **Winter 2026 Internships** in **Software Engineering, AI/
     <img src="https://img.shields.io/badge/Portfolio-Live_Site-202124?style=for-the-badge&logo=googlechrome&logoColor=D6B878&labelColor=17191D" alt="Portfolio Website" />
   </a>
   &nbsp;
-  <a href="https://github.com/tejaskute284-dotcom">
+  <a href="https://github.com/Tejaskute24">
     <img src="https://img.shields.io/badge/GitHub-tejaskute284--dotcom-202124?style=for-the-badge&logo=github&logoColor=D6B878&labelColor=17191D" alt="GitHub Profile" />
   </a>
   &nbsp;
